@@ -11,7 +11,7 @@ const spring = new Spring({
 	halfLife: 0.35 // time until amplitude is halved
 })
 const stretch = 0.00005
-
+console.log("test")
 function update(dt) {
 
 	// set the spring target
